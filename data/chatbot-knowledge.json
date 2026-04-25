@@ -1,0 +1,59 @@
+{
+  "persona": {
+    "name": "Bala Ramadurai",
+    "title": "Professor of Design Thinking & Innovation",
+    "institution": "Leading Design & Technology Institute",
+    "tagline": "Helping humans think better, build bolder, and lead with empathy."
+  },
+  "faqs": [
+    {
+      "keywords": ["who", "about", "background", "professor", "bala", "introduce"],
+      "answer": "Prof. Bala Ramadurai is a Design Thinking educator, innovation strategist, and mentor with over 18 years of experience. He bridges academia and industry by training students, professionals, and organizations in human-centered problem-solving. He has mentored 500+ students and delivered 100+ workshops globally."
+    },
+    {
+      "keywords": ["design thinking", "what is", "explain", "meaning", "concept"],
+      "answer": "Design Thinking is a human-centered approach to innovation that draws from the designer's toolkit to integrate the needs of people, the possibilities of technology, and the requirements of success. It follows five stages: Empathize → Define → Ideate → Prototype → Test. Prof. Bala teaches it as a mindset, not just a process."
+    },
+    {
+      "keywords": ["workshop", "training", "session", "program", "attend", "enroll"],
+      "answer": "Prof. Bala conducts workshops on Design Thinking Fundamentals, Innovation Strategy, Systems Thinking, and AI in Education. Programs range from 1-day intensives to 12-week corporate engagements. For upcoming sessions, check the Workshops section or use the Contact form."
+    },
+    {
+      "keywords": ["book", "publication", "research", "paper", "article", "wrote"],
+      "answer": "Prof. Bala has authored two books — 'Thinking by Design: A Practitioner's Guide' and 'Innovation Mindsets: From Classroom to Boardroom' — along with 20+ peer-reviewed research papers on Design Thinking pedagogy and AI integration in education."
+    },
+    {
+      "keywords": ["mentor", "mentorship", "startup", "student", "coached"],
+      "answer": "Prof. Bala has mentored over 120 startups and 500+ students across India and internationally. Many of his mentees have gone on to win national innovation awards, secure funding, and build impactful ventures."
+    },
+    {
+      "keywords": ["consult", "consulting", "hire", "collaborate", "industry", "corporate"],
+      "answer": "Prof. Bala offers consultancy services to organizations looking to build innovation cultures, train leadership teams in Design Thinking, and design human-centered strategies. Reach out via the Contact section for engagements."
+    },
+    {
+      "keywords": ["ai", "artificial intelligence", "technology", "education", "future"],
+      "answer": "Prof. Bala is a thought leader on the intersection of AI and education. He believes AI should augment human creativity, not replace it. His research and talks explore how Design Thinking frameworks can guide responsible AI integration in learning systems."
+    },
+    {
+      "keywords": ["systems thinking", "complexity", "systems"],
+      "answer": "Systems Thinking is one of Prof. Bala's core teaching areas. He teaches students to see problems as interconnected systems rather than isolated events — a skill critical for solving complex 21st-century challenges."
+    },
+    {
+      "keywords": ["innovation", "strategy", "entrepreneurship"],
+      "answer": "Prof. Bala's Innovation Strategy programs help organizations and teams move from idea generation to structured implementation. He uses frameworks like Jobs-to-be-Done, Blue Ocean Strategy, and Design Sprints."
+    },
+    {
+      "keywords": ["contact", "reach", "email", "connect", "talk"],
+      "answer": "You can reach Prof. Bala through the Contact section on this website. Fill in your name, email, and message — he or his team will get back within 2–3 business days."
+    },
+    {
+      "keywords": ["award", "recognition", "achievement", "honor"],
+      "answer": "Prof. Bala has received multiple recognitions including Best Educator awards, Innovation Champion titles, and has been featured in leading education and technology publications."
+    },
+    {
+      "keywords": ["speak", "speaker", "keynote", "conference", "talk"],
+      "answer": "Prof. Bala is an active keynote speaker at national and international conferences on Design Thinking, Innovation, and Future of Education. To invite him as a speaker, please use the Contact form."
+    }
+  ],
+  "fallback": "That's a great question! I don't have specific information on that topic yet. I'd recommend exploring the Insights section for in-depth articles, or reaching out directly through the Contact section — Prof. Bala's team will be happy to help."
+}
